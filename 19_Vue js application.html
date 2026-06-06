@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vue.js Application UI</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#42b883;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.navbar{
+    background:#35495e;
+    padding:15px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:white;
+}
+
+.hero h1{
+    color:#42b883;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#555;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    background:#42b883;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:40px 20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#35495e;
+}
+
+footer{
+    background:#35495e;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .navbar ul{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Vue.js Application</h1>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to Vue.js Project</h1>
+    <p>Build modern and responsive web applications.</p>
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h3>Fast Performance</h3>
+        <p>Optimized and lightweight frontend framework.</p>
+    </div>
+
+    <div class="card">
+        <h3>Reusable Components</h3>
+        <p>Create modular and maintainable UI components.</p>
+    </div>
+
+    <div class="card">
+        <h3>Easy Integration</h3>
+        <p>Integrate with existing projects quickly.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Vue.js Application. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
